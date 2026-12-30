@@ -234,50 +234,9 @@
     ]
    ]
   },
-  "blainvillemitsubishi.ca/occasion/mitsubishi-outlander_phev-2023-id14684822.html": {
-   "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
-   "sold_on": "2026-12-08",
-   "label": "2023 Mitsubishi Outlander PHEV SEL",
-   "year": "2023",
-   "trim": null,
-   "vehicle": "Mitsubishi Outlander PHEV",
-   "price": "$33,992",
-   "mileage": "57,010 km",
-   "province": null,
-   "url": "https://www.blainvillemitsubishi.ca/occasion/Mitsubishi-Outlander_PHEV-2023-id14684822.html",
-   "sources": [
-    {
-     "name": "Blainville Mitsubishi",
-     "url": "https://www.blainvillemitsubishi.ca/occasion/Mitsubishi-Outlander_PHEV-2023-id14684822.html"
-    },
-    {
-     "name": "Stjerome Mitsubishi",
-     "url": "https://www.stjeromemitsubishi.ca/occasion/Mitsubishi-Outlander_PHEV-2023-id14684822.html"
-    },
-    {
-     "name": "Terrebonne Mitsubishi",
-     "url": "https://www.terrebonnemitsubishi.ca/occasion/Mitsubishi-Outlander_PHEV-2023-id14684822.html"
-    },
-    {
-     "name": "Vaudreuil Mitsubishi",
-     "url": "https://www.vaudreuilmitsubishi.ca/occasion/Mitsubishi-Outlander_PHEV-2023-id14684822.html"
-    }
-   ],
-   "price_history": [
-    [
-     "2026-11-24",
-     34990
-    ],
-    [
-     "2026-11-30",
-     33992
-    ]
-   ]
-  },
   "blainvillemitsubishi.ca/occasion/mitsubishi-outlander_phev-2023-id14712301.html": {
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2023 Mitsubishi Outlander PHEV SEL",
    "year": "2023",
@@ -405,7 +364,7 @@
   },
   "blainvillemitsubishi.ca/occasion/mitsubishi-outlander_phev-2024-id14552364.html": {
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV SEL",
    "year": "2024",
@@ -499,7 +458,7 @@
   },
   "blainvillemitsubishi.ca/occasion/mitsubishi-outlander_phev-2024-id14706926.html": {
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV LE S-AWC",
    "year": "2024",
@@ -540,7 +499,7 @@
   },
   "blainvillemitsubishi.ca/occasion/mitsubishi-outlander_phev-2024-id14729996.html": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV LE S-AWC",
    "year": "2024",
@@ -581,7 +540,7 @@
   },
   "blainvillemitsubishi.ca/occasion/mitsubishi-outlander_phev-2024-id14767528.html": {
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV SEL",
    "year": "2024",
@@ -618,7 +577,7 @@
   },
   "blainvillemitsubishi.ca/occasion/mitsubishi-outlander_phev-2024-id14767816.html": {
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV SEL",
    "year": "2024",
@@ -663,7 +622,7 @@
   },
   "bouchervillemitsubishi.com/occasion/mitsubishi-outlander_phev-2024-id14481977.html": {
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV LE S-AWC",
    "year": "2024",
@@ -742,7 +701,7 @@
   },
   "brossardmitsubishi.ca/inventaire/occasion/2023/mitsubishi/outlander-phev/1810": {
    "first_seen": "2026-12-20",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2023 Mitsubishi Outlander PHEV SEL",
    "year": "2023",
@@ -1153,7 +1112,7 @@
   },
   "coupal-brassardmitsubishi.com/used/2023-mitsubishi-outlander_phev-id14767633.html": {
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2023 Mitsubishi Outlander PHEV GT Premium",
    "year": "2023",
@@ -1203,7 +1162,7 @@
   },
   "coupal-brassardmitsubishi.com/used/2024-mitsubishi-outlander_phev-id14802451.html": {
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV LE S-AWC",
    "year": "2024",
@@ -1223,6 +1182,31 @@
     [
      "2026-12-22",
      29997
+    ]
+   ]
+  },
+  "coupal-brassardmitsubishi.com/used/2024-mitsubishi-outlander_phev-id14824649.html": {
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "sold_on": null,
+   "label": "2024 Mitsubishi Outlander PHEV LE S-AWC",
+   "year": "2024",
+   "trim": null,
+   "vehicle": "Mitsubishi Outlander PHEV",
+   "price": "$33,997",
+   "mileage": "20,876 km",
+   "province": null,
+   "url": "https://www.coupal-brassardmitsubishi.com/used/2024-Mitsubishi-Outlander_PHEV-id14824649.html",
+   "sources": [
+    {
+     "name": "Coupal Brassard Mitsubishi",
+     "url": "https://www.coupal-brassardmitsubishi.com/used/2024-Mitsubishi-Outlander_PHEV-id14824649.html"
+    }
+   ],
+   "price_history": [
+    [
+     "2026-12-30",
+     33997
     ]
    ]
   },
@@ -1553,13 +1537,13 @@
   },
   "joliettemitsubishi.com/occasion/mitsubishi-outlander_phev-2023-id14677784.html": {
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2023 Mitsubishi Outlander PHEV GT S-AWC",
    "year": "2023",
    "trim": null,
    "vehicle": "Mitsubishi Outlander PHEV",
-   "price": "$35,262",
+   "price": "$34,992",
    "mileage": "58,657 km",
    "province": null,
    "url": "https://www.joliettemitsubishi.com/occasion/Mitsubishi-Outlander_PHEV-2023-id14677784.html",
@@ -1577,12 +1561,16 @@
     [
      "2026-12-19",
      35262
+    ],
+    [
+     "2026-12-30",
+     34992
     ]
    ]
   },
   "joliettemitsubishi.com/occasion/mitsubishi-outlander_phev-2024-id14727753.html": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV SEL",
    "year": "2024",
@@ -1611,7 +1599,7 @@
   },
   "joliettemitsubishi.com/occasion/mitsubishi-outlander_phev-2024-id14727755.html": {
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV LE",
    "year": "2024",
@@ -1640,7 +1628,7 @@
   },
   "joliettemitsubishi.com/occasion/mitsubishi-outlander_phev-2024-id14819779.html": {
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV LE S-AWC",
    "year": "2024",
@@ -1654,10 +1642,6 @@
     {
      "name": "Joliette Mitsubishi",
      "url": "https://www.joliettemitsubishi.com/occasion/Mitsubishi-Outlander_PHEV-2024-id14819779.html"
-    },
-    {
-     "name": "Toyotavictoriaville",
-     "url": "https://www.toyotavictoriaville.ca/used/2024-Mitsubishi-Outlander_PHEV-id14795628.html"
     }
    ],
    "price_history": [
@@ -1669,7 +1653,7 @@
   },
   "kijiji.ca/v-cars-trucks/bedford/2024-mitsubishi-outlander-phev-le/1745211587": {
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV LE",
    "year": "2024",
@@ -1744,7 +1728,7 @@
   },
   "kijiji.ca/v-cars-trucks/city-of-toronto/2024-mitsubishi-outlander-phev-le/1747405082": {
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV LE",
    "year": "2024",
@@ -1779,7 +1763,7 @@
   },
   "kijiji.ca/v-cars-trucks/guelph/2023-mitsubishi-outlander-phev-sel-awd-7-passenger-leather/1746260644": {
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2023 Mitsubishi Outlander PHEV SEL",
    "year": "2023",
@@ -1833,7 +1817,7 @@
   },
   "kijiji.ca/v-cars-trucks/laval-rive-nord/mitsubishi-outlander-phev-2023/1747325093": {
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2023 Mitsubishi Outlander PHEV",
    "year": "2023",
@@ -1913,7 +1897,7 @@
   },
   "kijiji.ca/v-cars-trucks/shawinigan/mitsubishi-outlander-phev-gt-s-awc-2024-a-vendre/1747557149": {
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV GT S-AWC",
    "year": "2024",
@@ -2038,7 +2022,7 @@
   },
   "montreal-mitsubishi.ca/occasion/mitsubishi-outlander_phev-2024-id14743642.html": {
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2024 Mitsubishi Outlander PHEV SEL",
    "year": "2024",
@@ -2103,7 +2087,7 @@
   },
   "prioautosales.com/listings/2023-mitsubishi-outlander-phev-gt-s-awc-7-passenger-hybrid": {
    "first_seen": "2026-11-06",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "sold_on": null,
    "label": "2023 Mitsubishi Outlander PHEV GT S-AWC",
    "year": "2023",
